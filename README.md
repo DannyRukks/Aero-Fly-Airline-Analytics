@@ -27,6 +27,8 @@ The primary objectives of this project are to:
 The solution consists of three interconnected dashboard pages.
 #### 1. Executive Overview
 The Executive Overview provides a high-level summary of airline operations, enabling management and stakeholders to quickly assess overall performance.
+![Aero-Fly-Airline-Analytics](Airline-Analytics/Images/1_Executive_Overview.jpg)
+
 **Key Performance Indicators:**
 |KPI	| Performance |
 |---------|---------|
@@ -51,6 +53,8 @@ The Executive Overview provides a high-level summary of airline operations, enab
 
 #### 2. Delay Analysis
 This page focuses on understanding where, when, and why flight delays occur. It provides a deeper examination of delay patterns, severity, and contributing factors.
+![Aero-Fly-Airline-Analytics](Airline-Analytics/Images/2_Delay_Analysis.jpg)
+
 **Key Performance Indicators:**
 |KPI	| Performance |
 |---------|---------|
@@ -77,6 +81,8 @@ This page focuses on understanding where, when, and why flight delays occur. It 
 #### 3. Airline & Airport Performance
 
 This dashboard evaluates airline and airport performance, focusing on punctuality, operational efficiency, and comparative performance across carriers and locations.
+![Aero-Fly-Airline-Analytics](Airline-Analytics/Images/3_Airline_and_Airport.jpg)
+
 **Key Performance Highlights:**
 |KPI	| Performance |
 |---------|---------|
@@ -103,6 +109,8 @@ This dashboard evaluates airline and airport performance, focusing on punctualit
 #### 4. Route & Operations Insights
 
 This dashboard Focuses on network capacity, fleet utilization, and disruption management.
+![Aero-Fly-Airline-Analytics](Airline-Analytics/Images/4_Route_and_Operations.jpg)
+
 **Key Performance Highlights:**
 |KPI	| Performance |
 |---------|---------|
@@ -119,29 +127,37 @@ This dashboard Focuses on network capacity, fleet utilization, and disruption ma
 - Fleet category performance (passenger load factor vs OTP for narrowbody, widebody and regional jets)
 
 **Business Insights:**
-- Cancellation Drivers: Identifies Carrier (245) and NAS (231) issues as the leading causes of flight cancellations, followed by Weather (168) and Security (8).
-- Geographic & Route Analysis: Interactive map of departure hubs paired with a Top 10 Busiest Routes table (led by ATL with 3,486 flights) tracking OTP, arrival delay, and Passenger Load Factor (~0.84–0.86).
-- Fleet & YoY Trends: Compares Narrowbody (82.0% OTP), Widebody (78.8% OTP), and Regional Jet (77.1% OTP) performance alongside a 2023 vs. 2024 monthly cancellation rate comparison.
+- Cancellation Drivers: Identifies Carrier (245) and NAS (231) issues as the leading causes of flight cancellations, followed by Weather
+  (168) and Security (8).
+- Geographic & Route Analysis: Interactive map of departure hubs paired with a Top 10 Busiest Routes table (led by ATL with 3,486
+  flights) tracking OTP, arrival delay, and Passenger Load Factor (~0.84–0.86).
+- Fleet & YoY Trends: Compares Narrowbody (82.0% OTP), Widebody (78.8% OTP), and Regional Jet (77.1% OTP) performance alongside a 2023
+  vs. 2024 monthly cancellation rate comparison.
+
+### 💡 Business Value
+- This project demonstrates how business intelligence can support the aviation industry by:
+- Improving Operational Efficiency: Identifying recurring delay patterns and potential areas for process improvement.
+- Enhancing Customer Experience: Monitoring punctuality and cancellations to support better passenger experiences.
+- Supporting Airline Benchmarking: Comparing airline performance using standardized operational KPIs.
+- Optimizing Airport Operations: Highlighting airports with lower punctuality for further investigation.
+- Enabling Data-Driven Decisions: Providing management with consolidated insights into airline operational performance.
+
+### 🛠️ Tools & Technologies
+- Business Intelligence & Data Visualization
+- Microsoft Power BI
+- Data visualization and dashboard development
+- Interactive reporting and KPI monitoring
+
+### 📌 Conclusion
+The Aero-Fly Airline Analytics Dashboard demonstrates the application of business intelligence and data analytics in solving operational challenges within the aviation industry.
+
+Through interactive reporting, KPI monitoring, delay analysis, and comparative airline performance evaluation, the project transforms operational data into actionable business insights.
+
+It showcases my ability to develop end-to-end analytical dashboards, translate business requirements into meaningful KPIs, identify performance trends, and communicate complex findings through intuitive visualizations.
 
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-Lowest Airport OTP
-
-76.3%
 
 
 
