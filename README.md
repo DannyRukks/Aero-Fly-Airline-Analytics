@@ -1,0 +1,11 @@
+## ✈️ Aero-Fly Airline Analytics Dashboard
+
+Airline Performance | Flight Delays | Operational Efficiency | Business Intelligence
+
+### 📌 Project Overview
+
+The Aero-Fly Airline Analytics Dashboard is an interactive business intelligence project designed to analyze airline operational performance, identify flight delay patterns, evaluate airline and airport efficiency, and provide actionable insights into flight punctuality.
+
+The project provides a comprehensive view of airline operations through three interactive dashboard pages: Executive Overview, Delay Analysis, and Airline & Airport Performance.
+
+By transforming airline operational data into meaningful visual insights, the dashboard enables stakeholders to monitor key performance indicators (KPIs), understand the underlying causes of flight delays, compare airline performance, and identify areas requiring operational improvement.
