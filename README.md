@@ -1,6 +1,6 @@
 ## ✈️ Aero-Fly Airline Analytics Dashboard
 
-Airline Performance | Flight Delays | Operational Efficiency | Business Intelligence
+***Airline Performance | Flight Delays | Operational Efficiency | Business Intelligence***
 
 ### 📌 Project Overview
 
