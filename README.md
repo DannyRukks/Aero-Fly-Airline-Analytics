@@ -24,7 +24,7 @@ The primary objectives of this project are to:
 
 ### 📊 Dashboard Overview
 
-The solution consists of three interconnected dashboard pages.
+The solution consists of four interconnected dashboard pages.
 #### 1. Executive Overview
 The Executive Overview provides a high-level summary of airline operations, enabling management and stakeholders to quickly assess overall performance.
 ![Aero-Fly-Airline-Analytics](Airline-Analytics/Images/1_Executive_Overview.jpg)
